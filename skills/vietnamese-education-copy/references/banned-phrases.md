@@ -26,7 +26,7 @@ regulated claim, not a tagline, whether or not money changed hands for it.
 | `(?:tốt\|giỏi\|xuất sắc\|uy tín\|chất lượng)\s+nhất` | "the best / most prestigious ..." | The core banned construction |
 | `duy nhất` | "the only" | Named verbatim in the statute |
 | `số\s*(?:một\|1)\b` | "number one" | Named verbatim in the statute |
-| `hàng đầu` | "leading" | Wording of similar meaning |
+| `(?<!khách )(?<!mặt )hàng đầu(?! tiên)` | "leading" | Wording of similar meaning |
 | `trường chuẩn quốc gia` | "nationally-standard school" | A specific accreditation status, not a compliment — requires the actual MoET recognition decision, not just the phrase |
 
 ## Disciplinary and assessment language

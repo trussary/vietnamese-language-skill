@@ -99,6 +99,20 @@ The near-inverse.
 - Concrete numbers over adjectives — and note that an unproven superlative is illegal while
   `nhanh hơn 3 lần` is a provable claim.
 
+### SaaS sold to small-business owners
+
+A self-serve tool whose buyer is the owner of a spa, clinic, café or tutoring centre — often
+older, on a phone, not technical — still takes `bạn`, not `anh/chị`. In a UI `anh/chị` forces a
+slash or a guessed gender and reads like a salesperson; `quý khách` reads like a bank. The
+tools these owners already use (Zalo, MoMo, the marketplace seller centres) all say `bạn`.
+Make it warm another way: short thuần Việt sentences, the owner's own words (`link`, `hồ sơ
+Google Maps`, `khách hỏi`), and numbers instead of adjectives.
+
+The register changes with the channel, not the customer: when the founder writes to one
+owner on Zalo or calls them, that is a person writing to a person, and `anh/chị` (with `em`
+for self to an older owner) is right — see the business-comms skill. Keep the two apart: the
+app and its emails stay `bạn` even after the founder has met the owner.
+
 ## Adding a register profile
 
 New verticals (government, education, medical) are welcome contributions. Open a

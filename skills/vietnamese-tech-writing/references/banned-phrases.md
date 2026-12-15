@@ -23,7 +23,7 @@ Same statute, same test, same annotation as everywhere else in this repo — see
 | `(?:tốt\|nhanh\|mạnh\|an toàn\|thông minh\|dễ dùng\|dễ sử dụng\|tiện lợi\|tiện dụng\|hiện đại\|đầy đủ\|chính xác\|ổn định\|phổ biến)\s+nhất` | "the best / fastest / safest ..." | The core banned construction |
 | `duy nhất` | "the only" | Named verbatim in the statute |
 | `số\s*(?:một\|1)\b` | "number one" | Named verbatim in the statute |
-| `hàng đầu` | "leading" | Wording of similar meaning |
+| `(?<!khách )(?<!mặt )hàng đầu(?! tiên)` | "leading" | Wording of similar meaning |
 | `(?<!#)#\s*1\b` | "#1" | Foreign equivalent; the lookbehind spares Markdown headings |
 | `\bno\.?\s*1\b` | "No.1" | Foreign equivalent |
 
@@ -42,6 +42,7 @@ person using the app.
 | `xử lý ngoại lệ` | `đã có lỗi xảy ra` | Implementation detail as an error message |
 | `mã lỗi không xác định` | `đã có lỗi xảy ra, vui lòng thử lại` | Tells the user nothing actionable |
 | `yêu cầu không hợp lệ` | `thông tin chưa đúng, vui lòng kiểm tra lại` | HTTP semantics as user copy |
+| `thực hiện bởi` | `do ... thực hiện` / `Đơn vị thực hiện:` | Passive-agent calque of "prepared by" on generated reports and PDFs |
 
 ## Error messages
 

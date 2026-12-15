@@ -4,6 +4,40 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.2.0] — 2026-12-15
+
+Lessons from auditing the Vietnamese copy of a shipped AI-visibility (GEO) SaaS for small-business
+owners: about 120 strings changed, and three of the defects were ones the linter should have
+caught or wrongly caught.
+
+### Added
+
+- **AI search, GEO and generated-report terms** in the tech-writing glossary — one term per
+  concept (`nhắc tên`, `trích dẫn`, `nguồn còn thiếu`, `độ hiện diện trên AI`, `lượt` vs `lần
+  kiểm tra`, `hồ sơ Google Maps`, `3/12`), plus how to word reports built from AI answers
+  without promising outcomes.
+- **"SaaS sold to small-business owners"** in the landing register guide: why such a tool still
+  takes `bạn`, and where the founder's own Zalo channel switches to `anh/chị`.
+- **Product alert emails** in the business-comms channel guide: subject, body, noise and
+  off-switch patterns for transactional alerts.
+- **`thực hiện bởi` calque row** (landing and tech-writing) — the "prepared by" passive on report
+  and PDF footers.
+- **7 eval pairs** (4 landing, 3 tech-writing), covering each of the above.
+
+### Changed
+
+- **`NUM003` now catches dollar amounts written the US way** inside Vietnamese copy (`US$0.21`,
+  `0.5 USD`) and suggests `0,21 USD` / `0,21 US$`. Grouped amounts like `$1.500` are left alone.
+  `locale-formatting.md` documents the rule.
+
+### Fixed
+
+- **`LAW001` false positive on `khách hàng đầu tiên`** ("the first customers")
+  and `mặt hàng đầu tiên`: the `hàng đầu` superlative pattern now skips both, in all five skills.
+
+Skill versions: landing-copy, tech-writing and business-comms 1.1.0; finance-copy 1.0.1;
+education-copy 2.0.1.
+
 ## [2.1.0] — 2026-08-22
 
 Expansion from four skills to five, adding school and academic writing.

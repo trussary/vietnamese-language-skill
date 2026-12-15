@@ -10,7 +10,7 @@ long in Vietnamese.
 
 Every ❌ string here is a deliberate defect, so this file is exempt from its own linter.
 
-**28 pairs.** Contributions welcome — see [CONTRIBUTING.md](../../../CONTRIBUTING.md).
+**31 pairs.** Contributions welcome — see [CONTRIBUTING.md](../../../CONTRIBUTING.md).
 
 ## Register
 
@@ -299,3 +299,33 @@ NPS is a 0–10 scale. Collapsing it to yes/no destroys the metric it exists to 
 `người nắm giữ cổ phần` means shareholder. The product sense stays English.
 
 <sub>id: `eng-stakeholder` · caught by: `CAL001`</sub>
+
+### 3 answers mentioned you
+
+❌ **3 câu trả lời có nhắc bạn**
+
+✅ **3 câu trả lời có nhắc tên bạn**
+
+Bare `nhắc bạn` also means "remind you". In an AI-visibility product the metric is `nhắc tên`; hold that one term across UI, report and email.
+
+<sub>id: `prod-mention-not-remind` · caught by: _not machine-detectable_</sub>
+
+### Named in 3 of 12 answers
+
+❌ **Được nhắc tên 3 trên 12 lần**
+
+✅ **Được nhắc tên trong 3/12 câu trả lời**
+
+`3 trên 12` is a calque of "3 of 12", and `lần` silently changes the unit from answers to times. Use `3/12` and keep the noun the English counts.
+
+<sub>id: `prod-fraction-slash` · caught by: _not machine-detectable_</sub>
+
+### (US$0.21 at the providers' API prices)
+
+❌ **(US$0.21, giá API của nhà cung cấp)**
+
+✅ **(0,21 US$, giá API của nhà cung cấp)**
+
+`Intl.NumberFormat('vi-VN', {style: 'currency', currency: 'USD'})` prints `0,21 US$`. A hand-built dollar string with `toFixed(2)` ships the English format.
+
+<sub>id: `prod-usd-decimal` · caught by: `NUM003`</sub>

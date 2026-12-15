@@ -10,7 +10,7 @@ long in Vietnamese.
 
 Every ❌ string here is a deliberate defect, so this file is exempt from its own linter.
 
-**35 pairs.** Contributions welcome — see [CONTRIBUTING.md](../../../CONTRIBUTING.md).
+**39 pairs.** Contributions welcome — see [CONTRIBUTING.md](../../../CONTRIBUTING.md).
 
 ## Calqued CTAs and UI strings
 
@@ -144,6 +144,16 @@ Translated 1990s English boilerplate. Vietnamese landing pages open with the val
 
 <sub>id: `cal-submit` · caught by: `CAL001`</sub>
 
+### Either you're on the shortlist, or you don't exist.
+
+❌ **Hoặc bạn có mặt trong đó, hoặc bạn không tồn tại.**
+
+✅ **Không có tên trong đó, khách gần như không biết đến bạn.**
+
+The English either/or punchline translated word for word. `không tồn tại` is literal existence, not invisibility; say what the customer experiences.
+
+<sub>id: `cal-either-or-exist` · caught by: _not machine-detectable_</sub>
+
 ## Passive-agent constructions
 
 ### Designed by leading architects
@@ -165,6 +175,16 @@ Translated 1990s English boilerplate. Vietnamese landing pages open with the val
 Same passive-agent calque. `Do X + verb` is the natural Vietnamese frame.
 
 <sub>id: `pas-built-by` · caught by: `CAL001`</sub>
+
+### Report prepared by Minh Digital
+
+❌ **Báo cáo thực hiện bởi Minh Digital**
+
+✅ **Đơn vị thực hiện: Minh Digital**
+
+`thực hiện bởi` is the English passive agent again, even without `được`. White-label PDF footers use a label, `Đơn vị thực hiện:`.
+
+<sub>id: `passive-prepared-by` · caught by: `CAL001`</sub>
 
 ## Grammar and pronouns
 
@@ -262,6 +282,16 @@ Labelling a render as an actual photo creates liability. Vietnamese pages carry 
 
 <sub>id: `legal-render-disclaimer` · caught by: _not machine-detectable_</sub>
 
+### The leading AI visibility tool. Free for our first 50 customers.
+
+❌ **Công cụ đo độ hiện diện trên AI hàng đầu Việt Nam.**
+
+✅ **Miễn phí cho 50 khách hàng đầu tiên dùng thử.**
+
+`hàng đầu` as a ranking claim needs proof. `khách hàng đầu tiên` only contains the same letters: it means the first customers and must not be flagged.
+
+<sub>id: `law-first-customers-not-leading` · caught by: `LAW001`</sub>
+
 ## Locale formatting
 
 ### Price: 2,500,000,000 VND
@@ -323,6 +353,16 @@ The trunk zero is dropped after the +84 country code.
 Vietnamese addresses run small to large, the reverse of English. Not machine-detectable — learn the order.
 
 <sub>id: `addr-order` · caught by: _not machine-detectable_</sub>
+
+### Cost: US$0.21 at the providers' API prices
+
+❌ **Chi phí: US$0.21 theo giá API của nhà cung cấp**
+
+✅ **Chi phí: 0,21 USD theo giá API của nhà cung cấp**
+
+A dollar amount inside Vietnamese copy still takes the decimal comma and the unit after the number. `US$0.21` is an English template string leaking through.
+
+<sub>id: `num-usd-decimal` · caught by: `NUM003`</sub>
 
 ## Register
 

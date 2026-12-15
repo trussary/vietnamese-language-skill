@@ -21,7 +21,7 @@ easiest to check.
 | `(?:tốt\|cao\|thấp\|nhanh\|an toàn\|uy tín\|lớn\|sinh lời\|hiệu quả\|minh bạch)\s+nhất` | "highest rate / safest / most reputable" | `lãi suất cao nhất` is the standard case |
 | `duy nhất` | "the only" | Named verbatim in the statute |
 | `số\s*(?:một\|1)\b` | "number one" | Named verbatim in the statute |
-| `hàng đầu` | "leading" | Wording of similar meaning |
+| `(?<!khách )(?<!mặt )hàng đầu(?! tiên)` | "leading" | Wording of similar meaning |
 | `đứng đầu` | "ranks first" | Same |
 | `(?<!#)#\s*1\b` | "#1" | Foreign equivalent; the lookbehind spares Markdown headings |
 | `\bno\.?\s*1\b` | "No.1" | Foreign equivalent |

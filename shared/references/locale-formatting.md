@@ -15,10 +15,15 @@ gets several of them wrong every time.
 | `2500000 VND` | `2.500.000 ₫` |
 | `2.5 tỷ` | `2,5 tỷ` |
 | `35,000,000/m2` | `35 triệu/m²` |
+| `US$0.21` / `$0.21` | `0,21 USD` / `0,21 US$` |
 
 - VND has **zero minor units** (ISO 4217) — never write `2.500.000,00 ₫`.
 - The `₫` symbol (U+20AB) goes **after** the number, with a space. `đồng` spelled out is
   equally correct and often warmer: `2,5 tỷ đồng`.
+- **Foreign currency follows the same rule.** A dollar amount inside Vietnamese copy takes the
+  decimal comma and the unit after the number: `0,21 USD`, or `0,21 US$` as
+  `Intl.NumberFormat('vi-VN', { style: 'currency', currency: 'USD' })` prints it. `US$0.21` is the
+  English format leaking through a template literal, and `NUM003` flags it.
 - `VND` in Latin letters is acceptable in tables, invoices, and technical contexts, but `₫`
   or `đồng` reads more natural in marketing copy.
 

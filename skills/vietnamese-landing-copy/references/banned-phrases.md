@@ -22,6 +22,7 @@ table below adds patterns that are not tied to a single UI string.
 | `được xây dựng bởi` | `do ... xây dựng` | Same passive-agent calque |
 | `được phát triển bởi` | `do ... phát triển` | Same passive-agent calque |
 | `được tạo ra bởi` | `do ... tạo ra` | Same passive-agent calque |
+| `thực hiện bởi` | `do ... thực hiện` / `Đơn vị thực hiện:` | Passive-agent calque of "prepared by", common on report and PDF footers |
 | `chúng tôi cung cấp những` | `chúng tôi mang đến` | Literal "we provide the" — stiff and rare in native copy |
 | `đừng bỏ lỡ cơ hội này` | `cơ hội có hạn` | Word-for-word "don't miss this opportunity" |
 | `hãy liên lạc với chúng tôi` | `liên hệ ngay` | `liên lạc` is contact-as-communication, not contact-as-enquiry |
@@ -85,6 +86,10 @@ Thương hiệu ghế massage số 1 Việt Nam <!-- proof: Khảo sát Nielsen 
 The annotation must sit on the same line, or the line immediately above, and should name the
 actual document. It suppresses the warning; it does not create the proof.
 
+One false friend to know: `hàng đầu` is also the tail of `khách hàng đầu tiên` (the first
+customers) and `mặt hàng đầu tiên` (the first item). Neither is a ranking claim, so the pattern
+below skips both instead of making writers rephrase correct Vietnamese.
+
 ### Patterns
 
 <!-- machine-readable: superlatives -->
@@ -94,7 +99,7 @@ actual document. It suppresses the warning; it does not create the proof.
 | `(?:tốt\|hay\|đẹp\|rẻ\|lớn\|to\|nhanh\|mạnh\|cao\|sang\|xịn\|uy tín\|chất lượng\|hiện đại\|cao cấp\|sang trọng\|tiện nghi\|đẳng cấp\|hoàn hảo\|tuyệt vời\|an toàn\|thông minh\|bền)\s+nhất` | "the best / cheapest / fastest ..." | The core banned construction |
 | `duy nhất` | "the only" | Named verbatim in the statute |
 | `số\s*(?:một\|1)\b` | "number one" | Named verbatim in the statute |
-| `hàng đầu` | "leading / top" | "Wording of similar meaning" — treat as covered |
+| `(?<!khách )(?<!mặt )hàng đầu(?! tiên)` | "leading / top" | "Wording of similar meaning" — treat as covered |
 | `đứng đầu` | "ranks first" | Same |
 | `vô địch` | "unbeatable" | Same |
 | `không ai sánh bằng` | "second to none" | Same |

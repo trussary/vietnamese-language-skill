@@ -53,6 +53,25 @@ Email: the subject line runs around 40 characters before mobile clients truncate
 preview text must differ from the subject — repeating it wastes the second line the inbox
 gives you.
 
+### Product alert emails
+
+Transactional alerts from a SaaS product (a score dropped, a competitor passed you, a job is
+waiting) are not advertising, so the opt-in rules above do not gate them, but they must still
+carry a working way to turn them off. They speak in the product's register (`bạn`), not the
+sales register.
+
+- **Subject: the subject first, then what changed.** `{brand}: được AI nhắc tên ít hơn trong
+  tuần này`, not `Thông báo quan trọng từ VGEO`. The brand name up front survives the
+  ~40-character mobile truncation.
+- **Body: the numbers, then one next step.** `Trong lượt kiểm tra này, AI nhắc tên {rival} 5 lần
+  và {brand} 3 lần.` Write fractions `3/12`, not `3 trên 12`.
+- **Say what is noise.** `Kết quả một tuần có thể dao động ngẫu nhiên; hãy xem xu hướng qua nhiều
+  lượt kiểm tra.` An alert that cries wolf gets filtered.
+- **End with the off switch,** in plain words: `Để tắt các email này, vào {url}`.
+- One term per concept across the app, the report and the email (see the tech-writing
+  glossary's AI-product table); an email that says `nhắc đến` under a screen that says
+  `nhắc tên` reads as two products.
+
 ## Marketplace listings — Shopee, Lazada, TikTok Shop
 
 Titles are a keyword string with a conventional shape, not a sentence:

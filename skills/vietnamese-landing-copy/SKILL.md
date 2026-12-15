@@ -3,7 +3,7 @@ name: vietnamese-landing-copy
 description: Writes and reviews native-quality Vietnamese (vi-VN) marketing copy for landing pages — especially real-estate (bất động sản) project pages, plus SaaS and e-commerce. Use whenever generating, translating, or reviewing Vietnamese website copy, headlines, CTAs, section labels, lead-form or legal text, or locale formatting (VND, dates, phone numbers). Fixes translationese, wrong pronouns and register, calqued CTAs, illegal ad superlatives, and broken Unicode or number formatting. Trigger on any Vietnamese landing page, đăng ký, tiện ích, căn hộ, dự án, or vi.json localization task.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   repository: "https://github.com/trussary/vietnamese-language-skill"
 ---
 

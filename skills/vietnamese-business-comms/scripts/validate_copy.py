@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-# GENERATED FILE — do not edit. Source: shared/scripts/validate_copy.py (sha256 f0874654375f9314).
+# GENERATED FILE — do not edit. Source: shared/scripts/validate_copy.py (sha256 024ef6e3c7bfe136).
 # Edit the source and run `python tools/sync_shared.py`.
 """Lint Vietnamese (vi-VN) copy for the defects LLMs reliably produce.
 
@@ -343,6 +343,9 @@ TONE_NEW_UY_RE = re.compile(rf"(?<![{VN_LETTER}])[{VN_LETTER}]*(?<![qQ])u[ỳý�
 NUM_COMMA_GROUP_RE = re.compile(r"(?<![\d.,])\d{1,3}(?:,\d{3})+(?![\d,])")
 NUM_UNGROUPED_RE = re.compile(r"(?<![\d.,])(\d{5,})(?![\d.,])\s*(VND|vnd|₫|đồng)")
 NUM_DOT_DECIMAL_RE = re.compile(r"(?<![\d.,])\d+\.\d{1,2}(?![\d])\s*(?:tỷ|tỉ|triệu|nghìn|%|m²)")
+# Foreign-currency amounts written the US way inside Vietnamese copy: "US$0.21", "$1.50", "0.21 USD".
+# vi-VN puts the decimal comma in and the unit after: "0,21 USD" / "0,21 US$" (Intl vi-VN output).
+NUM_USD_DOT_RE = re.compile(r"(?:(?<![\w$])US\$|(?<![\w$])\$)\s?(0\.\d{1,4}|\d+\.\d{1,2})(?![\d.])|(?<![\d.,])(0\.\d{1,4}|\d+\.\d{1,2})\s*(?:USD|US\$)(?![\w])")
 SQM_RE = re.compile(r"(?<![\w])m2(?![\w])", re.IGNORECASE)
 DATE_RE = re.compile(r"(?<![\d/])(\d{1,2})/(\d{1,2})/(\d{4})(?![\d/])")
 PHONE_RE = re.compile(r"\+84[\s.-]*0")
@@ -537,6 +540,12 @@ class Validator:
                 emit("NUM003", ERROR, i, m.start() + 1, m.group(0),
                      f"period used as a decimal separator in “{m.group(0)}”",
                      f"write “{fixed}”")
+
+            for m in NUM_USD_DOT_RE.finditer(line):
+                amount = (m.group(1) or m.group(2)).replace(".", ",")
+                emit("NUM003", ERROR, i, m.start() + 1, m.group(0),
+                     f"period used as a decimal separator in “{m.group(0)}”",
+                     f"write “{amount} USD” (or “{amount} US$”)")
 
             for m in SQM_RE.finditer(line):
                 emit("NUM004", WARN, i, m.start() + 1, m.group(0),

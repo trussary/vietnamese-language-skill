@@ -20,7 +20,7 @@ is why `LAW001` warns rather than blocks and why `<!-- proof: ... -->` suppresse
 | `(?:tốt\|hay\|đẹp\|rẻ\|lớn\|to\|nhanh\|mạnh\|cao\|sang\|xịn\|uy tín\|chất lượng\|hiện đại\|cao cấp\|sang trọng\|đẳng cấp\|hoàn hảo\|tuyệt vời\|an toàn\|bền\|bán chạy\|yêu thích\|nổi tiếng)\s+nhất` | "the best / cheapest / best-selling ..." | The core banned construction; `bán chạy nhất` is the campaign-specific case |
 | `duy nhất` | "the only" | Named verbatim in the statute |
 | `số\s*(?:một\|1)\b` | "number one" | Named verbatim in the statute |
-| `hàng đầu` | "leading" | Wording of similar meaning |
+| `(?<!khách )(?<!mặt )hàng đầu(?! tiên)` | "leading" | Wording of similar meaning |
 | `đứng đầu` | "ranks first" | Same |
 | `vô địch` | "unbeatable" | Same |
 | `không ai sánh bằng` | "second to none" | Same |
